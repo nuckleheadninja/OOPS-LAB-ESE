@@ -1,0 +1,13 @@
+# Ignore Tomcat directory
+apache-tomcat-*/
+tomcat.zip
+
+# Ignore compiled class files
+WebContent/WEB-INF/classes/
+*.class
+
+# Ignore temporary build files
+sources.txt
+
+# Ignore VS Code settings (optional, but good practice)
+# .vscode/
